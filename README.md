@@ -1,16 +1,15 @@
-## Hi there 👋
+# Good morning, I'm AzureHelix88 ✨
 
-<!--
-**AzureHelix88/AzureHelix88** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer. Minimal code, maximal vibes.
 
-Here are some ideas to get you started:
+Hey! Exploring Rust • iOS developer • Rust & Linux • plants & cycling
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I'm into:** open source, automation and Linux
+
+**What I'm up to:** Building my dotfiles; Exploring testing; Learning Haskell and Python.
+
+**Quick intro:** Software developer · Java.
+
+**Toolbox:** Elixir, Python, Go & Docker, Kotlin, C++ & Python
+
+That's all for now — have a great day.
